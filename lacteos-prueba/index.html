@@ -16,7 +16,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@500&family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#f7f3ea; --card:#fffdf8; --ink:#1d2433; --muted:#6b7280; --line:#e7e0d0;
@@ -292,6 +292,95 @@ body:has(#soloVer) main{opacity:.7;transition:opacity .2s}
 #soloVer{position:fixed;inset:0;z-index:60;background:transparent;cursor:progress}
 #soloVer .sv-b{position:fixed;left:50%;top:10px;transform:translateX(-50%);background:#1f3a5f;color:#fff;border-radius:20px;padding:7px 14px;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.2);display:flex;gap:8px;align-items:center;white-space:nowrap}
 </style>
+<style id="temas">
+/* V28: estilos para probar en PRUEBA. A = banco, B = delivery. Sin tema, la app se ve como siempre. */
+html[data-tema="a"]{--bg:#fff;--card:#fff;--ink:#0b0b0f;--muted:#5f6876;--line:#e9edf2;--brand:#0b0b0f;--brand-2:#1f2937;--accent:#0b0b0f;--accent-ink:#fff;--r:14px;--shadow:none;--ok:#17703a;--bad:#c4281c}
+html[data-tema="a"] body,html[data-tema="a"] button,html[data-tema="a"] input,html[data-tema="a"] select,html[data-tema="a"] textarea{font-family:Inter,"DM Sans",system-ui,sans-serif}
+html[data-tema="a"] header{background:#fff;color:#0b0b0f;border-bottom:1px solid var(--line)}
+html[data-tema="a"] .logo{background:#f1f3f6}
+html[data-tema="a"] .brand small{opacity:.6}
+html[data-tema="a"] .htasa,html[data-tema="a"] .hicon,html[data-tema="a"] .hsearch{background:#f1f3f6;color:#0b0b0f;border-color:transparent}
+html[data-tema="a"] .hsearch{color:#5f6876}html[data-tema="a"] .hsearch kbd{border-color:#cfd5de}
+html[data-tema="a"] .hb{border-color:#fff}
+html[data-tema="a"] .hnew{background:#0b0b0f;color:#fff;border-radius:999px}
+html[data-tema="a"] .hav{background:#0b0b0f;color:#fff}
+html[data-tema="a"] .hsalir{background:#f1f3f6;color:#0b0b0f;border-color:transparent}
+html[data-tema="a"] .mainnav button.on{color:#0b0b0f;border-bottom-color:#0b0b0f}
+html[data-tema="a"] .card,html[data-tema="a"] .kpi{border-color:var(--line);box-shadow:none}
+html[data-tema="a"] .kpi{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 2px;background:none}
+html[data-tema="a"] .kpi b{font-size:26px;font-weight:600;letter-spacing:-.02em}
+html[data-tema="a"] .card h2{font-size:18px;font-weight:600}
+html[data-tema="a"] .btn{border-radius:999px;background:#0b0b0f}
+html[data-tema="a"] .btn.full,html[data-tema="a"] .cbig{border-radius:14px;min-height:50px}
+html[data-tema="a"] .btn.sec{background:#f1f3f6;color:#0b0b0f;border:0}
+html[data-tema="a"] .btn.acc{background:#0b0b0f;color:#fff}
+html[data-tema="a"] .btn.bad{background:#fdecea;color:var(--bad);border:0}
+html[data-tema="a"] .chip{border-color:var(--line);background:#f1f3f6}
+html[data-tema="a"] .chip.on{background:#0b0b0f;border-color:#0b0b0f;color:#fff}
+html[data-tema="a"] .seg2{background:#f1f3f6}
+html[data-tema="a"] .seg.ord button.on,html[data-tema="a"] .seg button.on.plain{background:#0b0b0f}
+html[data-tema="a"] input:focus,html[data-tema="a"] select:focus,html[data-tema="a"] textarea:focus{border-color:#0b0b0f;box-shadow:0 0 0 3px rgba(11,11,15,.1)}
+html[data-tema="a"] .mtit,html[data-tema="a"] .ctit{color:#0b0b0f;font-weight:600;letter-spacing:-.02em}
+html[data-tema="a"] .bnav,html[data-tema="a"] .botnav{border-top:1px solid var(--line);box-shadow:none}
+html[data-tema="a"] .bnav button.on::before,html[data-tema="a"] .botnav button.on::before{left:calc(50% - 2px);right:auto;width:4px;height:4px;border-radius:50%;top:5px;background:#0b0b0f}
+html[data-tema="a"] .bnav button.on,html[data-tema="a"] .botnav button.on{color:#0b0b0f}
+html[data-tema="a"] .fab{background:#0b0b0f;color:#fff}
+html[data-tema="a"] .chero{background:#0b0b0f}
+html[data-tema="a"] .ccard{box-shadow:none;border:1px solid var(--line)}
+html[data-tema="a"] .cpagar{background:#f1f3f6}
+html[data-tema="a"] .pi:hover,html[data-tema="a"] .bi:hover{background:#f1f3f6}
+html[data-tema="a"] .sheet .tiles button.on{border-color:#0b0b0f;background:#f1f3f6}
+
+html[data-tema="b"]{--bg:#f3f7f6;--card:#fff;--ink:#17303a;--muted:#55707a;--line:#e1ebe9;--brand:#0f9d8a;--brand-2:#0b7e6e;--accent:#ffc233;--accent-ink:#3a2a00;--r:20px;--shadow:0 6px 18px rgba(15,70,60,.08);--ok:#1b7a3d;--bad:#c62828}
+html[data-tema="b"] body,html[data-tema="b"] button,html[data-tema="b"] input,html[data-tema="b"] select,html[data-tema="b"] textarea{font-family:Nunito,"DM Sans",system-ui,sans-serif;font-weight:600}
+html[data-tema="b"] header{background:#0f9d8a;border-radius:0 0 26px 26px;padding-bottom:16px}
+html[data-tema="b"] .topbar{filter:drop-shadow(0 6px 10px rgba(15,70,60,.18))}
+html[data-tema="b"] .logo{background:#fff}
+html[data-tema="b"] .hb{border-color:#0f9d8a}
+html[data-tema="b"] .hav{color:#0b7e6e}
+html[data-tema="b"] .hnew{border-radius:999px}
+html[data-tema="b"] .mainnav{background:transparent;border-bottom:0}
+html[data-tema="b"] .mainnav button{font-weight:700}
+html[data-tema="b"] .card,html[data-tema="b"] .kpi{border:0;border-radius:20px;box-shadow:var(--shadow)}
+html[data-tema="b"] .card h2{font-size:18px;font-weight:800}
+html[data-tema="b"] .kpi{border-radius:18px;padding:14px}
+html[data-tema="b"] .kpi b{font-size:23px}
+html[data-tema="b"] input,html[data-tema="b"] select,html[data-tema="b"] textarea{border-radius:14px;border-color:#d4e3e0}
+html[data-tema="b"] input:focus,html[data-tema="b"] select:focus,html[data-tema="b"] textarea:focus{border-color:#0f9d8a;box-shadow:0 0 0 3px rgba(15,157,138,.18)}
+html[data-tema="b"] .btn{border-radius:14px;font-weight:800;min-height:44px}
+html[data-tema="b"] .btn.sm{min-height:36px}
+html[data-tema="b"] .btn.sec{border-color:#bfe0da;color:#0b7e6e}
+html[data-tema="b"] .btn.bad{border-radius:14px}
+html[data-tema="b"] .chip,html[data-tema="b"] .cfil button{border-color:#d4e3e0}
+html[data-tema="b"] .seg2{background:#e1efec}
+html[data-tema="b"] .mtit,html[data-tema="b"] .ctit{color:#17303a;font-weight:800}
+html[data-tema="b"] .chero{background:#0f9d8a;border-radius:0 0 26px 26px}
+html[data-tema="b"] .ccard,html[data-tema="b"] .cblk{border-radius:22px;box-shadow:var(--shadow)}
+html[data-tema="b"] .cpagar{background:#fff1c2}
+html[data-tema="b"] .ctabs{background:#0f9d8a;border-radius:16px}
+html[data-tema="b"] .botnav{width:calc(100% - 24px);max-width:696px;bottom:calc(10px + env(safe-area-inset-bottom));border:0;border-radius:26px;box-shadow:0 8px 24px rgba(15,70,60,.22);padding-bottom:0;overflow:hidden}
+html[data-tema="b"] .botnav button.on::before,html[data-tema="b"] .bnav button.on::before{display:none}
+html[data-tema="b"] .botnav button.on{color:#0b7e6e;font-weight:800;background:#d9f1ed}
+html[data-tema="b"] .cbar{bottom:calc(82px + env(safe-area-inset-bottom));border-radius:18px;border:0;box-shadow:0 6px 18px rgba(15,70,60,.18)}
+html[data-tema="b"] body.rolb main{padding-bottom:calc(62px + env(safe-area-inset-bottom) + 44px)}
+html[data-tema="b"] body.rolb #toast{bottom:calc(90px + env(safe-area-inset-bottom))}
+@media(max-width:760px){
+  html[data-tema="b"] body.adm .bnav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));border:0;border-radius:26px;box-shadow:0 8px 24px rgba(15,70,60,.22);padding-bottom:0;overflow:hidden}
+  html[data-tema="b"] body.adm .bnav button.on{background:#d9f1ed;color:#0b7e6e;font-weight:800}
+  html[data-tema="b"] body.adm main{padding-bottom:110px}
+  html[data-tema="b"] body.adm #toast{bottom:96px}
+  html[data-tema="b"] body.adm .fab{bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+html[data-tema="a"] .banner{background:#fff;border:1px solid var(--line);border-left:4px solid var(--warn);color:var(--ink);border-radius:var(--r)}
+html[data-tema="a"] .banner.ok{border-left-color:var(--ok)}
+html[data-tema="a"] .bav{padding:10px 12px;min-height:56px}
+html[data-tema="a"] .bav span{background:#0b0b0f;color:#fff;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px}
+html[data-tema="b"] .banner{border-radius:18px}
+html[data-tema="b"] .bav{padding:10px 12px;min-height:56px}
+html[data-tema="b"] .bav span{background:#17303a;color:#fff;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px}
+.estilo-sel{display:flex;gap:6px;padding:4px 10px 8px}.estilo-sel button{flex:1;min-height:38px;border:1px solid var(--line);background:#fff;border-radius:10px;font-weight:700;cursor:pointer;color:var(--ink)}.estilo-sel button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+</style>
+<script>(function(){if(document.documentElement.hasAttribute('data-fijo'))return;try{var q=new URLSearchParams(location.search).get('tema'),k='lac_tema';if(q){if(q==='a'||q==='b')localStorage.setItem(k,q);else localStorage.removeItem(k)}var t=localStorage.getItem(k);if(t==='a'||t==='b')document.documentElement.setAttribute('data-tema',t)}catch(e){}})();</script>
 </head>
 <body>
 <div id="app"></div>
@@ -300,7 +389,7 @@ body:has(#soloVer) main{opacity:.7;transition:opacity .2s}
 /* ===== Configuración =====
    Si abres esta página desde GitHub Pages, pega aquí la URL de la aplicación web de Apps Script (termina en /exec). */
 const API_URL = 'https://script.google.com/macros/s/AKfycbxtmLEtXUAL55bavdg6tDmgFaT1ViHnMEmmknjcFR2HGP730x0rAUg6eBtbelGjDeTG_w/exec';
-const PANTALLA = 'V27'; // versión de esta pantalla (sirve para saber si el celular ya bajó la última)
+const PANTALLA = 'V28'; // versión de esta pantalla (sirve para saber si el celular ya bajó la última)
 // Cada app (real / prueba) guarda su usuario y PIN por separado, aunque estén en la misma dirección web.
 const NS = 'lac_' + (API_URL ? API_URL.replace(/\/exec$/, '').slice(-10) + '_' : '');
 
@@ -632,8 +721,9 @@ function bindCabecera() {
           if (S.tasaHoy && S.tasaHoy.tasa && Math.abs(t / S.tasaHoy.tasa - 1) > 0.1 && !confirm('La tasa ' + n2(t) + ' es muy distinta a la actual (' + n2(S.tasaHoy.tasa) + '). ¿Guardarla?')) return;
           tasaLocal(await call('guardarTasa', { fecha: f, tasa: t })); cerrarPop(); toast('Tasa guardada: ' + n2(t) + ' para el ' + fdate(f)); render(); }); }); };
   $('#hav').onclick = () => popover($('#hav'), `<div class="ph"><b style="font-size:15px;color:var(--ink)">${esc(USER.nombre)}</b><div class="small muted" style="font-weight:400;text-transform:none;letter-spacing:0">${esc(NOMBRE_ROL(USER.rol))} · ${esc(USR)}</div></div>
+      ${/prueba/i.test(location.pathname) && !document.documentElement.hasAttribute('data-fijo') ? `<div class="ph">Estilo (solo PRUEBA)</div><div class="estilo-sel">${[['', 'Original'], ['a', 'A · Banco'], ['b', 'B · Delivery']].map(([k, t]) => `<button data-estilo="${k}" class="${(document.documentElement.getAttribute('data-tema') || '') === k ? 'on' : ''}">${t}</button>`).join('')}</div>` : ''}
       <button class="pi" id="pmp"><span>🔑</span>Cambiar mi PIN</button><div class="pv small muted">Versión: pantalla ${PANTALLA}${USER.version ? ' · servidor V' + USER.version : ''}</div>
-      <button class="pi rojo" id="psal"><span>⏻</span>Cerrar sesión</button>`, d => { d.querySelector('#psal').onclick = () => { cerrarPop(); salir(); }; d.querySelector('#pmp').onclick = cambiarMiPin; });
+      <button class="pi rojo" id="psal"><span>⏻</span>Cerrar sesión</button>`, d => { d.querySelector('#psal').onclick = () => { cerrarPop(); salir(); }; d.querySelector('#pmp').onclick = cambiarMiPin; d.querySelectorAll('[data-estilo]').forEach(b => b.onclick = () => { const k = b.dataset.estilo; try { k ? localStorage.setItem('lac_tema', k) : localStorage.removeItem('lac_tema'); } catch (e) {} k ? document.documentElement.setAttribute('data-tema', k) : document.documentElement.removeAttribute('data-tema'); cerrarPop(); }); });
   const hs = $('#hbus'); if (hs) hs.onclick = abrirBuscador;
 }
 document.addEventListener('keydown', e => { if (e.key === '/' && USER && AL() && $('#hbus') && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) { e.preventDefault(); abrirBuscador(); } });
