@@ -1,6 +1,6 @@
 {
-  "name": "PRUEBA Aroma Real",
-  "short_name": "PRUEBA AR",
+  "name": "Aroma Real",
+  "short_name": "Aroma Real",
   "description": "Ventas, cobros, inventario y cierre de Aroma Real",
   "id": "./",
   "start_url": "./",
